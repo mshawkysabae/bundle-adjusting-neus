@@ -2,14 +2,14 @@
 
   <h1 align="center">Bundle-Adjusting NeuS</h1>
   <p align="center">
-    <a href="https://darkgeekms.github.io/">Mohamed S. Sabae</a>
+    <a href="https://mshawkysabae.github.io/">Mohamed S. Sabae</a>
     ·
     <a href="https://scholar.google.com/citations?user=i1qvgx4AAAAJ&hl=en">Hoda A. Baraka</a>
     ·
     <a href="https://scholar.google.com/citations?user=38yr_I8AAAAJ&hl=en">Mayada M. Hadhoud</a>
 
   </p>
-  <h3 align="center"><a href="https://arxiv.org/abs/2312.15238">Paper</a> | <a href="https://link.springer.com/article/10.1007/s10055-026-01423-1">Extended Journal Paper</a> | <a href="https://darkgeekms.github.io/projects/nopose-neus/">Project Page</a></h3>
+  <h3 align="center"><a href="https://arxiv.org/abs/2312.15238">Paper</a> | <a href="https://link.springer.com/article/10.1007/s10055-026-01423-1">Extended Journal Paper</a> | <a href="https://mshawkysabae.github.io/projects/nopose-neus/">Project Page</a></h3>
   <div align="center"></div>
 </p>
 
@@ -28,7 +28,7 @@ Neural implicit surface reconstruction method that extends NeuS by enabling join
 - Clone the repository:
 
 ```bash
-git clone https://github.com/DarkGeekMS/bundle-adjusting-neus.git
+git clone https://github.com/mshawkysabae/bundle-adjusting-neus.git
 cd bundle-adjusting-neus
 pip install -r requirements.txt
 ```
